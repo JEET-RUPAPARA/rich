@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## Unreleased
 
+### Fixed
+
+- Fixed tab width measurement in Text and Syntax so fitted panels and tables allow room for expanded tabs. https://github.com/Textualize/rich/issues/4255
+
 ### Changed
 
 - Dropped support for Python 3.9

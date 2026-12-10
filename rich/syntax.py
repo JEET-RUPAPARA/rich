@@ -617,7 +617,8 @@ class Syntax(JupyterMixin):
         if self.code_width is not None:
             width = self.code_width + self._numbers_column_width + padding + 1
             return Measurement(self._numbers_column_width, width)
-        lines = self.code.splitlines()
+        _, processed_code = self._process_code(self.code)
+        lines = processed_code.splitlines()
         width = (
             self._numbers_column_width
             + padding

@@ -696,6 +696,11 @@ class Text(JupyterMixin):
         self, console: "Console", options: "ConsoleOptions"
     ) -> Measurement:
         text = self.plain
+        if "\t" in text:
+            tab_size = console.tab_size if self.tab_size is None else self.tab_size
+            expanded_text = self.copy()
+            expanded_text.expand_tabs(tab_size or 8)
+            text = expanded_text.plain
         lines = text.splitlines()
         max_text_width = max(cell_len(line) for line in lines) if lines else 0
         words = text.split()
