@@ -2,6 +2,8 @@
 
 Jeet Ashwinbhai Rupapara · Track 1 · [Rich issue #4255](https://github.com/Textualize/rich/issues/4255)
 
+The final instructions require a video of six minutes or less showing the issue before and after, the new test, the tests running, and a few explained lines of code. The five-minute flow below fits that limit. Add the accessible recording link to `REPORT.md` after uploading the video. Email the project branch link to `jbc@bu.edu`, with the student on Cc, by December 10 at 11:59 p.m.
+
 ## Install and run
 
 The verified environment is CPython 3.13.5 on macOS. Rich supports Python 3.13, so these commands select it explicitly instead of the repository's Python 3.15 development default.

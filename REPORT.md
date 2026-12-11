@@ -35,7 +35,7 @@ The first 20 project cases produced 13 failures on the original implementation. 
 
 ## AI use and individual contribution
 
-Jeet Ashwinbhai Rupapara is the sole student submitting this project. OpenAI Codex assisted with the proposal, environment setup, tests, implementation, and report. The student selected the project through discussion and requested each stage. The code, tests, and prose were generated with AI assistance. The student's final review, ability to explain every submitted line, and live demonstration remain personal responsibilities.
+Jeet Ashwinbhai Rupapara is the sole student submitting this project. OpenAI Codex assisted with the proposal, environment setup, tests, implementation, and report. The student selected the project through discussion and requested each stage. The code, tests, and prose were generated with AI assistance. The student's final review, ability to explain every submitted line, and recorded video demonstration remain personal responsibilities.
 
 | Stage | AI assistance | What was checked |
 | --- | --- | --- |
