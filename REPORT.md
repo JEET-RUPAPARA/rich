@@ -3,6 +3,10 @@
 **Jeet Ashwinbhai Rupapara · EC602 Design by Software · Fall 2026**  
 Track 1 · Solo project · December 10, 2026
 
+## Video demonstration
+
+[Watch the recorded demonstration (5 minutes 55 seconds)](https://drive.google.com/file/d/1iIRs-8CScjiVg7XmMmjwq6oTsCPr0oRo/view?usp=sharing). The Google Drive file is shared with `jbc@bu.edu` as a viewer. The recording shows the original bug, a failing regression test, the measurement changes, the corrected output, and the passing tests. If Drive's streaming preview is still processing, the original video can be downloaded from the same link.
+
 ## Work completed
 
 This project addresses Rich issue #4255. Rich measures text before choosing the size of a table cell or fitted panel. The original `Text` and `Syntax` measurements counted tabs as zero-width, while their renderers expanded tabs into spaces. A table could wrap a path, and a fitted code panel could clip a line even with room available. The reproduction uses an 80-column console and needs no external files. [Original issue](https://github.com/Textualize/rich/issues/4255)
