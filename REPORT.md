@@ -9,13 +9,13 @@ Track 1 · Solo project · December 10, 2026
 
 ## Work completed
 
-This project addresses Rich issue #4255. Rich measures text before choosing the size of a table cell or fitted panel. The original `Text` and `Syntax` measurements counted tabs as zero-width, while their renderers expanded tabs into spaces. A table could wrap a path, and a fitted code panel could clip a line even with room available. The reproduction uses an 80-column console and needs no external files. [Original issue](https://github.com/Textualize/rich/issues/4255)
+In this project, I address Rich issue #4255. Rich measures text before choosing the size of a table cell or fitted panel. The original `Text` and `Syntax` measurements counted tabs as zero-width, while their renderers expanded tabs into spaces. A table could wrap a path, and a fitted code panel could clip a line even with room available. My reproduction uses an 80-column console and needs no external files. [Original issue](https://github.com/Textualize/rich/issues/4255)
 
-The starting point was upstream commit `3a109ccdffe5b2d0e30684a304fbd388e99ce57b`. For `Text("ab\tcd")`, it reported four columns while the displayed text occupied ten with eight-column tab stops. The table split `path` from `/usr/bin`. The code panel clipped `fmt.Println("hello")` after `hel`. The repaired version reports ten columns with tab size eight and six with tab size four. Both displayed examples now fit their complete content.
+My starting point was upstream commit `3a109ccdffe5b2d0e30684a304fbd388e99ce57b`. For `Text("ab\tcd")`, it reported four columns while the displayed text occupied ten with eight-column tab stops. The table split `path` from `/usr/bin`. The code panel clipped `fmt.Println("hello")` after `hel`. The repaired version reports ten columns with tab size eight and six with tab size four. Both displayed examples now fit their complete content.
 
 The implementation changes two measurement methods. `Text.__rich_measure__` expands tabs on a copy using the text's own tab size or the console's setting. `Syntax.__rich_measure__` measures code after the same preparation used for rendering. The repository includes 26 regression and compatibility cases, a changelog entry, and a runnable demonstration. `DEMO.md` gives installation, test, and presentation commands.
 
-The functional scope covers plain text, highlighted code, inherited and explicit tab settings, wide characters, combining accents, preserved text and styles, and panel width limits. Validation was performed on CPython 3.13.5 and macOS. Validation on other Python versions and operating systems remains undone. The submitted work is the project branch of my fork. An upstream pull request and maintainer acceptance remain outside the completed work.
+The functional scope covers plain text, highlighted code, inherited and explicit tab settings, wide characters, combining accents, preserved text and styles, and panel width limits. My validation environment was CPython 3.13.5 on macOS. I have not validated other Python versions or operating systems. I am submitting the project branch of my fork. I have not opened an upstream pull request or obtained maintainer acceptance.
 
 ## Two design decisions
 
@@ -39,7 +39,7 @@ The first 20 project cases produced 13 failures on the original implementation. 
 
 ## AI use and individual contribution
 
-Jeet Ashwinbhai Rupapara is the sole student submitting this project. OpenAI Codex assisted with the proposal, environment setup, tests, implementation, and report. The student selected the project through discussion and requested each stage. The code, tests, and prose were generated with AI assistance. The student's final review, ability to explain every submitted line, and recorded video demonstration remain personal responsibilities.
+I am the sole student submitting this project. I used OpenAI Codex for assistance with the proposal, environment setup, tests, implementation, and report. I selected the project through discussion and requested each stage. My code, tests, and report prose were generated with AI assistance. I remain responsible for reviewing the submission and being able to explain every submitted line. I recorded the video demonstration myself.
 
 | Stage | AI assistance | What was checked |
 | --- | --- | --- |
@@ -51,4 +51,4 @@ Jeet Ashwinbhai Rupapara is the sole student submitting this project. OpenAI Cod
 
 Codex initially suspected that `NO_COLOR` caused the logging snapshot failure. Removing that variable did not fix it. Inspecting the missing hyperlinks and rerunning the test through a path without spaces identified the relevant environment difference. This was an AI hypothesis that the experiment rejected, and it was recorded before the repair work.
 
-The public issue supplied the reproduction and describes other contributors' investigations. The implementation was developed from the checked-out Rich methods and local tests, with no patches imported from another contributor's fork. The contribution guide and AI policy were read. Rich requires a maintainer-approved solution discussion and AI disclosure for an AI-generated upstream PR. The course allows grading the work in the student's fork. [Rich AI policy](https://github.com/Textualize/rich/blob/main/AI_POLICY.md)
+The public issue supplied the reproduction and describes other contributors' investigations. My implementation was developed with Codex from the checked-out Rich methods and local tests, with no patches imported from another contributor's fork. I used Codex to review the contribution guide and AI policy. Rich requires a maintainer-approved solution discussion and AI disclosure for an AI-generated upstream PR. The course allows grading the work in my fork. [Rich AI policy](https://github.com/Textualize/rich/blob/main/AI_POLICY.md)
